@@ -1,0 +1,12 @@
+# Emacs files
+*~
+\#*\#
+.\#*
+
+# Python
+*.egg-info/
+.eggs/
+__pycache__/
+.venv/
+.cache/
+logs/
